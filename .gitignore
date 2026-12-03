@@ -1,0 +1,5 @@
+# Frame verifikasi dan file kerja render, bukan video final
+frame-*.jpg
+work/
+*.log
+.DS_Store
